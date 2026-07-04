@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NADIR · STATION</title>
+<meta name="theme-color" content="#0B0B0C">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/nadir-logo.png">
+<link rel="apple-touch-icon" href="assets/nadir-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="canvas">
+
+  <!-- ============ INTRO / LEGEND (visible sur desktop uniquement) ============ -->
+  <div class="legend">
+    <div>
+      <div class="kicker">Prototype cliquable · 1a</div>
+      <div class="brand">NADIR</div>
+      <div class="brand-sub">STATION</div>
+    </div>
+    <div class="lede">Tape le bouton et laisse tourner. Un écran, un geste : géoloc, météo de la nuit, point le plus froid, puis une vraie alarme (AlarmKit).</div>
+
+    <div class="panel">
+      <div class="panel-title">GESTES</div>
+      <div class="gestes">
+        <div class="geste"><span>01</span>Horloge en direct</div>
+        <div class="geste"><span>02</span>Journal terminal, ligne à ligne</div>
+        <div class="geste"><span>03</span>Progression par segments</div>
+        <div class="geste"><span>04</span>Température qui roule jusqu'au minimum</div>
+        <div class="geste"><span>05</span>Courbe de la nuit tracée une fois</div>
+        <div class="geste"><span>06</span>Levier ON qui glisse une fois réglé</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">DÉMO · SAUTER À UN ÉTAT</div>
+      <div class="chips">
+        <div class="chip" data-demo="idle">REPOS</div>
+        <div class="chip" data-demo="run">SÉQUENCE</div>
+        <div class="chip" data-demo="done">RÉGLÉE</div>
+        <div class="chip" data-demo="already">DÉJÀ RÉGLÉE</div>
+        <div class="chip" data-demo="error">ERREUR</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PHONE ============ -->
+  <div class="phone-col">
+    <div class="phone-label">STATION</div>
+    <div class="phone">
+
+      <!-- status bar -->
+      <div class="statusbar">
+        <span id="clock">--:--</span>
+        <span class="statusbar-right">
+          <span id="battery-pct">100%</span>
+          <span class="battery"><span class="battery-fill" id="battery-fill"></span></span>
+        </span>
+      </div>
+
+      <!-- ===== SPLASH ===== -->
+      <div class="screen splash" id="screen-splash">
+        <img class="splash-logo" src="assets/nadir-logo.png" alt="NADIR">
+        <div class="splash-id">
+          <div class="splash-name">NADIR</div>
+          <div class="splash-sub">STATION</div>
+        </div>
+      </div>
+
+      <!-- ===== IDLE ===== -->
+      <div class="screen" id="screen-idle" hidden>
+        <div class="app-header">
+          <div class="header-row">
+            <img class="logo-sm" src="assets/nadir-logo.png" alt="">
+            <div class="header-id">
+              <div class="app-name">NADIR</div>
+              <div class="app-sub">STATION · V1.0</div>
+            </div>
+          </div>
+          <div class="hr"></div>
+        </div>
+        <div class="idle-main">
+          <div class="hero">Ouvre au<br>plus froid.</div>
+          <div class="copy">Règle l'alarme du point le plus froid de cette nuit. Tu ouvres tes fenêtres pile à ce moment. La chaleur sort, le frais entre.</div>
+          <div class="steps"><span>› GÉOLOC</span><span>› MÉTÉO</span><span>› ALARME</span></div>
+        </div>
+        <div class="idle-bottom">
+          <div class="staterow"><span>ÉTAT</span><span>EN VEILLE</span></div>
+          <div class="cta" id="btn-arm"><span class="glyph">⌖</span>LOCALISER &amp; RÉGLER</div>
+          <div class="footnote">AUTORISE TA POSITION AU 1ER LANCEMENT<br>PUIS PROGRAMME L'ALARME · MÊME EN SILENCIEUX</div>
+        </div>
+      </div>
+
+      <!-- ===== WORKING ===== -->
+      <div class="screen" id="screen-working" hidden>
+        <div class="work-header">
+          <div class="section-label">CALCUL EN COURS</div>
+          <div class="hr"></div>
+        </div>
+        <div class="coords">⌖ <span id="coords">··.··°N ···.··°E</span></div>
+        <div class="logs" id="logs"></div>
+        <div class="work-bottom">
+          <div class="segs" id="segs">
+            <div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div>
+            <div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div>
+            <div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div>
+          </div>
+          <div class="read-line">LECTURE DE 9H DE PRÉVISION<span class="caret"></span></div>
+        </div>
+      </div>
+
+      <!-- ===== DONE ===== -->
+      <div class="screen" id="screen-done" hidden>
+        <div class="done-top">
+          <div class="done-top-label" id="done-top-label">ALARME RÉGLÉE · CETTE NUIT</div>
+          <div class="ontag">● ON</div>
+        </div>
+        <div class="done-block">
+          <div class="minilabel">POINT LE PLUS FROID</div>
+          <svg class="bigtime" viewBox="0 0 345 126" width="345" height="126">
+            <defs>
+              <linearGradient id="heat" x1="0%" y1="0%" x2="100%" y2="34%">
+                <stop offset="0%" stop-color="#eeb85a"/><stop offset="26%" stop-color="#d76a3c"/><stop offset="50%" stop-color="#9a6a8f"/><stop offset="74%" stop-color="#4f77c0"/><stop offset="100%" stop-color="#8fc9e8"/>
+              </linearGradient>
+              <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="2" intercept="-0.5"/><feFuncG type="linear" slope="2" intercept="-0.5"/><feFuncB type="linear" slope="2" intercept="-0.5"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer></filter>
+              <clipPath id="clip"><text id="bigtime-clip" x="0" y="102" font-family="'Space Grotesk',sans-serif" font-weight="700" font-size="124" letter-spacing="-5">04:17</text></clipPath>
+            </defs>
+            <text id="bigtime-text" x="0" y="102" font-family="'Space Grotesk',sans-serif" font-weight="700" font-size="124" letter-spacing="-5" fill="url(#heat)">04:17</text>
+            <rect x="0" y="0" width="345" height="126" filter="url(#grain)" clip-path="url(#clip)" opacity="0.72" style="mix-blend-mode:overlay"/>
+          </svg>
+          <div class="temp-row">
+            <div class="temp-num"><span id="temp-disp">11</span>°</div>
+            <div class="temp-label">MINIMUM DE LA NUIT<br><span id="temp-delta">−13° VS MAINTENANT</span></div>
+          </div>
+        </div>
+        <div class="curve-wrap">
+          <svg id="curve" viewBox="0 0 345 158" width="345" height="158">
+            <g stroke="rgba(255,255,255,.12)" stroke-width="1"><line x1="20" y1="24" x2="332" y2="24"/><line x1="20" y1="64" x2="332" y2="64"/><line x1="20" y1="104" x2="332" y2="104"/><line x1="20" y1="140" x2="332" y2="140"/></g>
+            <line id="curve-marker-line" x1="230" y1="24" x2="230" y2="138" stroke="#F4F4F2" stroke-width="1" stroke-dasharray="3 4"/>
+            <polyline id="curve-line" class="curve-line" points="" fill="none" stroke="#F4F4F2" stroke-width="2.5"/>
+            <circle id="curve-dot" cx="230" cy="138" r="5.5" fill="#0B0B0C" stroke="#F4F4F2" stroke-width="2.5"/>
+            <text id="curve-label" x="238" y="34" fill="#F4F4F2" font-family="Space Mono" font-size="13" font-weight="700">04:17 · 11°</text>
+            <g fill="#6E6E6E" font-family="Space Mono" font-size="11" id="curve-xlabels"><text x="20" y="154">22h</text><text x="120" y="154">01h</text><text x="212" y="154">04h</text><text x="306" y="154">07h</text></g>
+          </svg>
+        </div>
+        <div class="meta-rows">
+          <div class="meta-row"><span class="k">LIEU</span><span id="place">—</span></div>
+          <div class="meta-row"><span class="k">SONNERIE</span><span>MÊME EN SILENCIEUX</span></div>
+        </div>
+        <div class="spacer"></div>
+        <div class="lever-wrap">
+          <div class="lever" id="lever">
+            <div class="lever-half">OFF</div>
+            <div class="lever-half">ON</div>
+            <div class="lever-knob" id="lever-knob">OFF</div>
+          </div>
+          <div class="done-note" id="done-note">S'AJOUTE À TES ALARMES · SONNE MÊME EN SILENCIEUX</div>
+        </div>
+      </div>
+
+      <!-- ===== ERROR ===== -->
+      <div class="screen" id="screen-error" hidden>
+        <div class="work-header">
+          <div class="section-label">ERREUR</div>
+          <div class="hr"></div>
+        </div>
+        <div class="err-main">
+          <div class="bang">!</div>
+          <div class="err-title" id="err-title">Météo<br>indisponible.</div>
+          <div class="copy" id="err-copy">Impossible de récupérer la prévision de la nuit. Vérifie ta connexion, puis règle à nouveau.</div>
+          <div class="err-list" id="err-list">› GÉOLOC ........... ✓
+› MÉTÉO NUIT ....... ✕
+› ALARME ........... ○</div>
+        </div>
+        <div class="err-bottom"><div class="cta" id="btn-retry">RÉESSAYER</div></div>
+      </div>
+
+      <!-- ===== RING (l'alarme sonne, app ouverte) ===== -->
+      <div class="screen ring" id="screen-ring" hidden>
+        <div class="ring-main">
+          <div class="ring-tag">● ALARME · POINT LE PLUS FROID</div>
+          <div class="ring-time" id="ring-time">04:17</div>
+          <div class="ring-copy">OUVRE LES FENÊTRES.<br>LA CHALEUR SORT, LE FRAIS ENTRE.</div>
+        </div>
+        <div class="ring-bottom"><div class="cta" id="btn-stop">ARRÊTER</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

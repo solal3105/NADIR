@@ -1,0 +1,18 @@
+{
+  "name": "NADIR · STATION",
+  "short_name": "NADIR",
+  "description": "Règle l'alarme du point le plus froid de la nuit. La chaleur sort, le frais entre.",
+  "lang": "fr",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B0B0C",
+  "theme_color": "#0B0B0C",
+  "icons": [
+    {
+      "src": "assets/nadir-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

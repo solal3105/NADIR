@@ -1,0 +1,59 @@
+name: NadirStation
+options:
+  bundleIdPrefix: com.solalgendrin
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: ZUTQ26CJ6T
+targets:
+  NadirStation:
+    type: application
+    platform: iOS
+    sources:
+      - NadirStation
+      # vue du widget, partagée pour le harnais de rendu DEBUG
+      - NadirWidget/ColdestPointView.swift
+    dependencies:
+      - target: NadirWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.solalgendrin.nadir
+        PRODUCT_NAME: NADIR
+        INFOPLIST_FILE: NadirStation/Info.plist
+        GENERATE_INFOPLIST_FILE: false
+        CODE_SIGN_ENTITLEMENTS: NadirStation/NadirStation.entitlements
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_PREVIEWS: true
+        SWIFT_EMIT_LOC_STRINGS: false
+
+  NadirWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - NadirWidget
+      # partagé avec l'app : thème, texte « heat », plan, stockage
+      - NadirStation/Theme/Theme.swift
+      - NadirStation/Theme/NoiseTexture.swift
+      - NadirStation/Views/Components/HeatText.swift
+      - NadirStation/Model/AlarmPlan.swift
+      - NadirStation/Services/PlanStore.swift
+      - NadirStation/Resources/Fonts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.solalgendrin.nadir.widget
+        INFOPLIST_FILE: NadirWidget/Info.plist
+        GENERATE_INFOPLIST_FILE: false
+        CODE_SIGN_ENTITLEMENTS: NadirWidget/NadirWidget.entitlements
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: true
+        SWIFT_EMIT_LOC_STRINGS: false

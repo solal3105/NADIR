@@ -1,0 +1,682 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B893E932019F70BC168019E /* SpaceGrotesk-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 934B3A4EAC09D42545B886BB /* SpaceGrotesk-Bold.ttf */; };
+		1C8409D0E1DEF7EC8B48DB8B /* NadirWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D59418DF84F971E9FD53896 /* NadirWidget.swift */; };
+		245E25C8D7B25E10A06D7F45 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9C5EF76E01768D982B83EAD /* AboutView.swift */; };
+		40B91541544D418D83D097CF /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32AADEE2A5C9759A9E492FE6 /* ErrorView.swift */; };
+		4286F603A3E43C9C66E8BA37 /* DoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8785B82AD4EE853A03038C3C /* DoneView.swift */; };
+		43805C68D14EBD002189F400 /* NoiseTexture.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB3C28186A6E43E3DC48088D /* NoiseTexture.swift */; };
+		4B79A27FD08C104E4F606F21 /* SpaceMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9BFCAAAA49ECC0A7AFA491E /* SpaceMono-Bold.ttf */; };
+		4C65560CA83A45AD536E4727 /* ColdestPointView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E16502D12E607233D4749178 /* ColdestPointView.swift */; };
+		522EC631D7C5520DCD40D74A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 969BAF96AB96147D9987B5F6 /* PrivacyInfo.xcprivacy */; };
+		523FE3E8B42B735385FFE19A /* LeverToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3059F50879B70FC7E69E59 /* LeverToggle.swift */; };
+		5F9140385ABE6E7D913CEACA /* WidgetSnapshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED6EF7A029A218775534C294 /* WidgetSnapshots.swift */; };
+		69A23D2F3D078DB33194C7E9 /* HeatText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25CC79B2E367BBFA2C55C374 /* HeatText.swift */; };
+		69E335D55D24ADBF02C7DA93 /* StationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6EE4D629A256BB967DB8851 /* StationView.swift */; };
+		6A4911C9DF042AC826E234B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5289BCAB347CFF3BBA2A49E2 /* Assets.xcassets */; };
+		6E56993B463CC58FE85DEE99 /* Primitives.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2427BD3108C582CD3A3CC08 /* Primitives.swift */; };
+		70159052E993F49D2B7C7C50 /* NightPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EFC2CC555C5008C436FF81F /* NightPlanner.swift */; };
+		703CF5B5C86CB46509F422D2 /* StationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BEE9A80A2D19123E8970993 /* StationModel.swift */; };
+		7193ECDC153CA86A3B5C0F3B /* AlarmDebug.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBFBA8D2E5FF1F0FEDD2B6BB /* AlarmDebug.swift */; };
+		735DD1FE17D45C96457634D8 /* SpaceMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8A04302378F4D36304915F0 /* SpaceMono-Regular.ttf */; };
+		76C92C510F6793C62739F620 /* AlarmPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45AA51ED370AB30243AE27EE /* AlarmPlan.swift */; };
+		77222E0F3E24DFB1B2960A13 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D5C51B61D7AD9C450A7D91 /* OnboardingView.swift */; };
+		77599165F3BB8600C7419B34 /* NoiseTexture.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB3C28186A6E43E3DC48088D /* NoiseTexture.swift */; };
+		7AC3B3F63B371A5A54B2F573 /* PlanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15DFC4D5421AA50ACE8085B5 /* PlanStore.swift */; };
+		7FAA4CF889086A9E114E0869 /* SpaceGrotesk-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9FF9C3E389920EA201F7A943 /* SpaceGrotesk-Medium.ttf */; };
+		87030A80547123D8AF74C0EF /* NadirWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 24F12897EFF43ACDF292283D /* NadirWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		90929632DA2151499EFF2650 /* AlarmPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45AA51ED370AB30243AE27EE /* AlarmPlan.swift */; };
+		9BE8FD262F64233C4DD46C10 /* HeatText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25CC79B2E367BBFA2C55C374 /* HeatText.swift */; };
+		9FD56B18D8B84257AF72C0F0 /* StopAlarmIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 649ED29B4C937520CECC128E /* StopAlarmIntent.swift */; };
+		A1D476AE6DC880A30B97FCA1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B585817320A71E2F62DCB9F0 /* PrivacyInfo.xcprivacy */; };
+		A5413772891A083C83CF77E7 /* SpaceMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B8A04302378F4D36304915F0 /* SpaceMono-Regular.ttf */; };
+		AAD453E3EDE86215EC9F29F3 /* ForecastService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2205E78B5630516388B6A6E3 /* ForecastService.swift */; };
+		AD0CED252864A975B3D18481 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5AD9047EE080DDC1459BED6 /* SplashView.swift */; };
+		ADDE059F600ED245139F957A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FAB5C50EDC254E7F30166D7 /* Theme.swift */; };
+		B3335B0C8179C788C2F7C740 /* WorkingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B70FF888CB24DA7FD90B489 /* WorkingView.swift */; };
+		BB1AA2FE187F3F52917ADD0B /* PlanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15DFC4D5421AA50ACE8085B5 /* PlanStore.swift */; };
+		BBCCFA988F1B2A055D2631B4 /* SpaceGrotesk-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 934B3A4EAC09D42545B886BB /* SpaceGrotesk-Bold.ttf */; };
+		C68B6CF3A7DAEFC48134FFFC /* SpaceGrotesk-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9FF9C3E389920EA201F7A943 /* SpaceGrotesk-Medium.ttf */; };
+		C8C21ACB485E113D5FD02815 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D342155CCA17ECE47E69468 /* LocationService.swift */; };
+		CE89206B60784F076771B161 /* AlarmService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4303AB114E147A2EA2711339 /* AlarmService.swift */; };
+		DC0AB16D290E19D4EBF4AB15 /* SpaceGrotesk-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 67D727E569255EC37A30A2D0 /* SpaceGrotesk-Regular.ttf */; };
+		E486A548230E29C63D5099A5 /* NadirApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F39445852639FF8B5D5CAA /* NadirApp.swift */; };
+		E498B054C35C63483439B279 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FAB5C50EDC254E7F30166D7 /* Theme.swift */; };
+		E8402C6DC5FE5A6A64DD261D /* NightCurveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03DD9BE7D44D4F0587F802EB /* NightCurveView.swift */; };
+		EB7705617215C001AD593004 /* ColdestPointView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E16502D12E607233D4749178 /* ColdestPointView.swift */; };
+		EE4B3CEEF69C4855564AA2E7 /* SpaceGrotesk-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 67D727E569255EC37A30A2D0 /* SpaceGrotesk-Regular.ttf */; };
+		F790F86094BB0DCBF6FCB0D2 /* IdleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 458B6945895F2EEE3EB7643C /* IdleView.swift */; };
+		FAF34D9F4B283F8F05A36381 /* StationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A70FED9E4D4D48309980556F /* StationError.swift */; };
+		FB0D2742B48160EF43BCF59F /* SpaceMono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9BFCAAAA49ECC0A7AFA491E /* SpaceMono-Bold.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5FF795B8D6DF218945E94E29 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C41AB9619080F8520451F88 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 076D361F187486D5F8CC465E;
+			remoteInfo = NadirWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		433D1182D388AF2530F171AA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				87030A80547123D8AF74C0EF /* NadirWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03DD9BE7D44D4F0587F802EB /* NightCurveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightCurveView.swift; sourceTree = "<group>"; };
+		0E14357C68189CED296F4549 /* NadirWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NadirWidget.entitlements; sourceTree = "<group>"; };
+		107E46CF77E0BC1D0D22FFCE /* NadirStation.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NadirStation.entitlements; sourceTree = "<group>"; };
+		15DFC4D5421AA50ACE8085B5 /* PlanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanStore.swift; sourceTree = "<group>"; };
+		1B8F77D4AC8161D6A6152D6E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2205E78B5630516388B6A6E3 /* ForecastService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastService.swift; sourceTree = "<group>"; };
+		24F12897EFF43ACDF292283D /* NadirWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NadirWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		24F39445852639FF8B5D5CAA /* NadirApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NadirApp.swift; sourceTree = "<group>"; };
+		25CC79B2E367BBFA2C55C374 /* HeatText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeatText.swift; sourceTree = "<group>"; };
+		2B70FF888CB24DA7FD90B489 /* WorkingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkingView.swift; sourceTree = "<group>"; };
+		2D342155CCA17ECE47E69468 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		30FC9BC5753CCE7AA49CB9CB /* NadirStation.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NadirStation.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3263F975456962C1FD05C28A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		32AADEE2A5C9759A9E492FE6 /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
+		4303AB114E147A2EA2711339 /* AlarmService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmService.swift; sourceTree = "<group>"; };
+		458B6945895F2EEE3EB7643C /* IdleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdleView.swift; sourceTree = "<group>"; };
+		45AA51ED370AB30243AE27EE /* AlarmPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmPlan.swift; sourceTree = "<group>"; };
+		5289BCAB347CFF3BBA2A49E2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5D59418DF84F971E9FD53896 /* NadirWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NadirWidget.swift; sourceTree = "<group>"; };
+		5EFC2CC555C5008C436FF81F /* NightPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightPlanner.swift; sourceTree = "<group>"; };
+		649ED29B4C937520CECC128E /* StopAlarmIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopAlarmIntent.swift; sourceTree = "<group>"; };
+		67D727E569255EC37A30A2D0 /* SpaceGrotesk-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-Regular.ttf"; sourceTree = "<group>"; };
+		6BEE9A80A2D19123E8970993 /* StationModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationModel.swift; sourceTree = "<group>"; };
+		8785B82AD4EE853A03038C3C /* DoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoneView.swift; sourceTree = "<group>"; };
+		934B3A4EAC09D42545B886BB /* SpaceGrotesk-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-Bold.ttf"; sourceTree = "<group>"; };
+		969BAF96AB96147D9987B5F6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		9FAB5C50EDC254E7F30166D7 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		9FF9C3E389920EA201F7A943 /* SpaceGrotesk-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-Medium.ttf"; sourceTree = "<group>"; };
+		A70FED9E4D4D48309980556F /* StationError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationError.swift; sourceTree = "<group>"; };
+		B585817320A71E2F62DCB9F0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B8A04302378F4D36304915F0 /* SpaceMono-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceMono-Regular.ttf"; sourceTree = "<group>"; };
+		BB3C28186A6E43E3DC48088D /* NoiseTexture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoiseTexture.swift; sourceTree = "<group>"; };
+		C9BFCAAAA49ECC0A7AFA491E /* SpaceMono-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceMono-Bold.ttf"; sourceTree = "<group>"; };
+		D5AD9047EE080DDC1459BED6 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		D5D5C51B61D7AD9C450A7D91 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		DA3059F50879B70FC7E69E59 /* LeverToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeverToggle.swift; sourceTree = "<group>"; };
+		E16502D12E607233D4749178 /* ColdestPointView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColdestPointView.swift; sourceTree = "<group>"; };
+		E2427BD3108C582CD3A3CC08 /* Primitives.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Primitives.swift; sourceTree = "<group>"; };
+		ED6EF7A029A218775534C294 /* WidgetSnapshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshots.swift; sourceTree = "<group>"; };
+		F6EE4D629A256BB967DB8851 /* StationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationView.swift; sourceTree = "<group>"; };
+		F9C5EF76E01768D982B83EAD /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		FBFBA8D2E5FF1F0FEDD2B6BB /* AlarmDebug.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmDebug.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0406E1B51A4680B1DDD6739E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F9C5EF76E01768D982B83EAD /* AboutView.swift */,
+				8785B82AD4EE853A03038C3C /* DoneView.swift */,
+				32AADEE2A5C9759A9E492FE6 /* ErrorView.swift */,
+				458B6945895F2EEE3EB7643C /* IdleView.swift */,
+				D5D5C51B61D7AD9C450A7D91 /* OnboardingView.swift */,
+				D5AD9047EE080DDC1459BED6 /* SplashView.swift */,
+				2B70FF888CB24DA7FD90B489 /* WorkingView.swift */,
+				ED56574FFC662945BB117F6D /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		27D0E1A850F6CE5BA08477D9 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4303AB114E147A2EA2711339 /* AlarmService.swift */,
+				2205E78B5630516388B6A6E3 /* ForecastService.swift */,
+				2D342155CCA17ECE47E69468 /* LocationService.swift */,
+				15DFC4D5421AA50ACE8085B5 /* PlanStore.swift */,
+				649ED29B4C937520CECC128E /* StopAlarmIntent.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4A0069B27D2C3591D255786B /* NadirStation */ = {
+			isa = PBXGroup;
+			children = (
+				3263F975456962C1FD05C28A /* Info.plist */,
+				107E46CF77E0BC1D0D22FFCE /* NadirStation.entitlements */,
+				B585817320A71E2F62DCB9F0 /* PrivacyInfo.xcprivacy */,
+				7C0FA52E06C24132C6F63FA2 /* App */,
+				95042672AD2091A9865EE6C6 /* Model */,
+				7706E1EAF9E55551381F9CC9 /* Resources */,
+				27D0E1A850F6CE5BA08477D9 /* Services */,
+				923DFF7694E98B54014271A5 /* Theme */,
+				0406E1B51A4680B1DDD6739E /* Views */,
+			);
+			path = NadirStation;
+			sourceTree = "<group>";
+		};
+		7706E1EAF9E55551381F9CC9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5289BCAB347CFF3BBA2A49E2 /* Assets.xcassets */,
+				F0D381E91F963C1A6F4D4ADA /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7BBA98DAA6AFF0FF5FA1C21A = {
+			isa = PBXGroup;
+			children = (
+				4A0069B27D2C3591D255786B /* NadirStation */,
+				D6875494AF6752080FBB9023 /* NadirWidget */,
+				B8F5855FA97E36B2A88F9F07 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7C0FA52E06C24132C6F63FA2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FBFBA8D2E5FF1F0FEDD2B6BB /* AlarmDebug.swift */,
+				24F39445852639FF8B5D5CAA /* NadirApp.swift */,
+				F6EE4D629A256BB967DB8851 /* StationView.swift */,
+				ED6EF7A029A218775534C294 /* WidgetSnapshots.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		923DFF7694E98B54014271A5 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				BB3C28186A6E43E3DC48088D /* NoiseTexture.swift */,
+				9FAB5C50EDC254E7F30166D7 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		95042672AD2091A9865EE6C6 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				45AA51ED370AB30243AE27EE /* AlarmPlan.swift */,
+				5EFC2CC555C5008C436FF81F /* NightPlanner.swift */,
+				A70FED9E4D4D48309980556F /* StationError.swift */,
+				6BEE9A80A2D19123E8970993 /* StationModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B8F5855FA97E36B2A88F9F07 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				30FC9BC5753CCE7AA49CB9CB /* NadirStation.app */,
+				24F12897EFF43ACDF292283D /* NadirWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D6875494AF6752080FBB9023 /* NadirWidget */ = {
+			isa = PBXGroup;
+			children = (
+				E16502D12E607233D4749178 /* ColdestPointView.swift */,
+				1B8F77D4AC8161D6A6152D6E /* Info.plist */,
+				0E14357C68189CED296F4549 /* NadirWidget.entitlements */,
+				5D59418DF84F971E9FD53896 /* NadirWidget.swift */,
+				969BAF96AB96147D9987B5F6 /* PrivacyInfo.xcprivacy */,
+			);
+			path = NadirWidget;
+			sourceTree = "<group>";
+		};
+		ED56574FFC662945BB117F6D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				25CC79B2E367BBFA2C55C374 /* HeatText.swift */,
+				DA3059F50879B70FC7E69E59 /* LeverToggle.swift */,
+				03DD9BE7D44D4F0587F802EB /* NightCurveView.swift */,
+				E2427BD3108C582CD3A3CC08 /* Primitives.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F0D381E91F963C1A6F4D4ADA /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				934B3A4EAC09D42545B886BB /* SpaceGrotesk-Bold.ttf */,
+				9FF9C3E389920EA201F7A943 /* SpaceGrotesk-Medium.ttf */,
+				67D727E569255EC37A30A2D0 /* SpaceGrotesk-Regular.ttf */,
+				C9BFCAAAA49ECC0A7AFA491E /* SpaceMono-Bold.ttf */,
+				B8A04302378F4D36304915F0 /* SpaceMono-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		076D361F187486D5F8CC465E /* NadirWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1BB532B59CF55B9DD8A6896 /* Build configuration list for PBXNativeTarget "NadirWidget" */;
+			buildPhases = (
+				BEDB6CEDED63F430611EC625 /* Sources */,
+				B584DEE7C826EE0282D3A9C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NadirWidget;
+			packageProductDependencies = (
+			);
+			productName = NadirWidget;
+			productReference = 24F12897EFF43ACDF292283D /* NadirWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DCFE7874547B26334E31FAA3 /* NadirStation */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3EDE6A7140602F1929879332 /* Build configuration list for PBXNativeTarget "NadirStation" */;
+			buildPhases = (
+				915CACDD4F3F701807CBBF68 /* Sources */,
+				00F40AFA47A68E2733A2666F /* Resources */,
+				433D1182D388AF2530F171AA /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FF9D3FE26C24EC5AC64B4EA0 /* PBXTargetDependency */,
+			);
+			name = NadirStation;
+			packageProductDependencies = (
+			);
+			productName = NadirStation;
+			productReference = 30FC9BC5753CCE7AA49CB9CB /* NadirStation.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2C41AB9619080F8520451F88 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					076D361F187486D5F8CC465E = {
+						DevelopmentTeam = ZUTQ26CJ6T;
+						ProvisioningStyle = Automatic;
+					};
+					DCFE7874547B26334E31FAA3 = {
+						DevelopmentTeam = ZUTQ26CJ6T;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 251285A514F2027EBFD5AA03 /* Build configuration list for PBXProject "NadirStation" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7BBA98DAA6AFF0FF5FA1C21A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B8F5855FA97E36B2A88F9F07 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DCFE7874547B26334E31FAA3 /* NadirStation */,
+				076D361F187486D5F8CC465E /* NadirWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00F40AFA47A68E2733A2666F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A4911C9DF042AC826E234B5 /* Assets.xcassets in Resources */,
+				A1D476AE6DC880A30B97FCA1 /* PrivacyInfo.xcprivacy in Resources */,
+				0B893E932019F70BC168019E /* SpaceGrotesk-Bold.ttf in Resources */,
+				C68B6CF3A7DAEFC48134FFFC /* SpaceGrotesk-Medium.ttf in Resources */,
+				DC0AB16D290E19D4EBF4AB15 /* SpaceGrotesk-Regular.ttf in Resources */,
+				FB0D2742B48160EF43BCF59F /* SpaceMono-Bold.ttf in Resources */,
+				735DD1FE17D45C96457634D8 /* SpaceMono-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B584DEE7C826EE0282D3A9C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				522EC631D7C5520DCD40D74A /* PrivacyInfo.xcprivacy in Resources */,
+				BBCCFA988F1B2A055D2631B4 /* SpaceGrotesk-Bold.ttf in Resources */,
+				7FAA4CF889086A9E114E0869 /* SpaceGrotesk-Medium.ttf in Resources */,
+				EE4B3CEEF69C4855564AA2E7 /* SpaceGrotesk-Regular.ttf in Resources */,
+				4B79A27FD08C104E4F606F21 /* SpaceMono-Bold.ttf in Resources */,
+				A5413772891A083C83CF77E7 /* SpaceMono-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		915CACDD4F3F701807CBBF68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				245E25C8D7B25E10A06D7F45 /* AboutView.swift in Sources */,
+				7193ECDC153CA86A3B5C0F3B /* AlarmDebug.swift in Sources */,
+				90929632DA2151499EFF2650 /* AlarmPlan.swift in Sources */,
+				CE89206B60784F076771B161 /* AlarmService.swift in Sources */,
+				4C65560CA83A45AD536E4727 /* ColdestPointView.swift in Sources */,
+				4286F603A3E43C9C66E8BA37 /* DoneView.swift in Sources */,
+				40B91541544D418D83D097CF /* ErrorView.swift in Sources */,
+				AAD453E3EDE86215EC9F29F3 /* ForecastService.swift in Sources */,
+				9BE8FD262F64233C4DD46C10 /* HeatText.swift in Sources */,
+				F790F86094BB0DCBF6FCB0D2 /* IdleView.swift in Sources */,
+				523FE3E8B42B735385FFE19A /* LeverToggle.swift in Sources */,
+				C8C21ACB485E113D5FD02815 /* LocationService.swift in Sources */,
+				E486A548230E29C63D5099A5 /* NadirApp.swift in Sources */,
+				E8402C6DC5FE5A6A64DD261D /* NightCurveView.swift in Sources */,
+				70159052E993F49D2B7C7C50 /* NightPlanner.swift in Sources */,
+				43805C68D14EBD002189F400 /* NoiseTexture.swift in Sources */,
+				77222E0F3E24DFB1B2960A13 /* OnboardingView.swift in Sources */,
+				7AC3B3F63B371A5A54B2F573 /* PlanStore.swift in Sources */,
+				6E56993B463CC58FE85DEE99 /* Primitives.swift in Sources */,
+				AD0CED252864A975B3D18481 /* SplashView.swift in Sources */,
+				FAF34D9F4B283F8F05A36381 /* StationError.swift in Sources */,
+				703CF5B5C86CB46509F422D2 /* StationModel.swift in Sources */,
+				69E335D55D24ADBF02C7DA93 /* StationView.swift in Sources */,
+				9FD56B18D8B84257AF72C0F0 /* StopAlarmIntent.swift in Sources */,
+				ADDE059F600ED245139F957A /* Theme.swift in Sources */,
+				5F9140385ABE6E7D913CEACA /* WidgetSnapshots.swift in Sources */,
+				B3335B0C8179C788C2F7C740 /* WorkingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BEDB6CEDED63F430611EC625 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76C92C510F6793C62739F620 /* AlarmPlan.swift in Sources */,
+				EB7705617215C001AD593004 /* ColdestPointView.swift in Sources */,
+				69A23D2F3D078DB33194C7E9 /* HeatText.swift in Sources */,
+				1C8409D0E1DEF7EC8B48DB8B /* NadirWidget.swift in Sources */,
+				77599165F3BB8600C7419B34 /* NoiseTexture.swift in Sources */,
+				BB1AA2FE187F3F52917ADD0B /* PlanStore.swift in Sources */,
+				E498B054C35C63483439B279 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FF9D3FE26C24EC5AC64B4EA0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 076D361F187486D5F8CC465E /* NadirWidget */;
+			targetProxy = 5FF795B8D6DF218945E94E29 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1641C0609B70DE782B67D4C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NadirStation/NadirStation.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NadirStation/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solalgendrin.nadir;
+				PRODUCT_NAME = NADIR;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		282E3E3E187D1A61DE42EAF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NadirStation/NadirStation.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NadirStation/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solalgendrin.nadir;
+				PRODUCT_NAME = NADIR;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3DEF0D310005CD40634232BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ZUTQ26CJ6T;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		51518D0D2733972D70749CF5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NadirWidget/NadirWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NadirWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solalgendrin.nadir.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8EF7664172C0C8D0CE4BA1FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ZUTQ26CJ6T;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F80C976E7BCD55E74BDA4F48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NadirWidget/NadirWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NadirWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.solalgendrin.nadir.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		251285A514F2027EBFD5AA03 /* Build configuration list for PBXProject "NadirStation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DEF0D310005CD40634232BD /* Debug */,
+				8EF7664172C0C8D0CE4BA1FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3EDE6A7140602F1929879332 /* Build configuration list for PBXNativeTarget "NadirStation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1641C0609B70DE782B67D4C5 /* Debug */,
+				282E3E3E187D1A61DE42EAF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1BB532B59CF55B9DD8A6896 /* Build configuration list for PBXNativeTarget "NadirWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51518D0D2733972D70749CF5 /* Debug */,
+				F80C976E7BCD55E74BDA4F48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2C41AB9619080F8520451F88 /* Project object */;
+}
